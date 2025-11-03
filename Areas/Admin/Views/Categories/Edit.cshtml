@@ -1,0 +1,16 @@
+﻿@using KShope.Models
+@model Category
+
+
+<form method="post" action="/Admin/Categories/Update">
+
+    <input type="hidden" name="Id" value="@Model.Id" class="form-control" id="categoryNmae" placeholder="Enter Category Name...">
+    <div class="form-group">
+        <label for="exampleInputEmail1">Name</label>
+        <input type="text" name="Name" value="@Model.Name" class="form-control" id="categoryNmae" placeholder="Enter Category Name...">
+        <span class="text-danger" asp-validation-for="Name"></span>
+    </div>
+    <td>
+        <button type="submit" class="btn btn-block btn-success btn-sm mt-3">Update</button>
+    </td>
+</form>

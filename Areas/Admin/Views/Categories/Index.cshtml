@@ -1,0 +1,35 @@
+﻿@using KShope.Models
+@model List<Category>
+
+<div class="card-body table-responsive p-0" style="height: 300px;">
+    <table class="table table-head-fixed text-nowrap">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Action</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var i in @Model)
+            {
+                <tr>
+                    <td>
+						@i.Id
+
+                    </td>
+                    <td>
+                        @i.Name
+                    </td>
+                    <td>
+                        <a href="#" class="btn btn-outline-info">Detalies</a>
+                        <a href="/Admin/Categories/Edit/@i.Id" class="btn btn-outline-warning">Edit</a>
+                        <a href="/Admin/Categories/Remove/@i.Id" class="btn btn-outline-danger">Delete</a>
+                    </td>
+
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
